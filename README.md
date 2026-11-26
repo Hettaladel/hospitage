@@ -3,6 +3,7 @@
 **Date:** October – December 2025 · 4th-year engineering (ING 4), Project Management module, University of Boumerdès (UMBB)
 **Supervisor:** Dr Y. Yahiatene
 **Team:** Adel Hettal, Abderrahmane Ferhat, Abdelmalek Benayad Cherif, Amine Malki, Houssem Hafid
+**Project summary (PDF):** [docs/project-summary.pdf](docs/project-summary.pdf)
 
 A web platform where medical students find and apply for hospital internships ("stages"), doctors review the applications for the internships they supervise, and an administrator manages hospitals, offers and accounts. It replaces a paper-and-email process. The interface is in French.
 
