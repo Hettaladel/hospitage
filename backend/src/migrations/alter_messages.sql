@@ -1,0 +1,5 @@
+USE stages_medecine;
+
+ALTER TABLE messages
+ADD COLUMN is_deleted BOOLEAN DEFAULT FALSE,
+ADD COLUMN reaction VARCHAR(50) DEFAULT NULL;

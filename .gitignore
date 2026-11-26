@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# User uploads (CVs and documents sent by students)
+backend/uploads/*
+!backend/uploads/applications/
+backend/uploads/applications/*
+!backend/uploads/applications/.gitkeep
+
+# OS / editor
+.DS_Store
+__MACOSX/
+.idea/
